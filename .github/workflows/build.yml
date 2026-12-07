@@ -28,8 +28,12 @@ jobs:
       - name: Build APK
         run: ./gradlew :app:assembleDebug
 
+      - name: Find APK (shows location in log)
+        run: find . -name "*.apk" -type f -print
+
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
           name: TemporaryRoot
-          path: app/build/outputs/apk/debug/app-debug.apk
+          path: "**/*.apk"
+          if-no-files-found: error
