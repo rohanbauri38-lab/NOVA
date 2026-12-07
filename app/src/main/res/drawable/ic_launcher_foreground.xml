@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Dark rounded tile -->
+    <path
+        android:fillColor="#FF022C22"
+        android:pathData="M36,16 h36 a20,20 0 0 1 20,20 v36 a20,20 0 0 1 -20,20 h-36 a20,20 0 0 1 -20,-20 v-36 a20,20 0 0 1 20,-20 Z" />
+
+    <!-- Terminal chevron ">" -->
+    <path
+        android:fillColor="#FF34D399"
+        android:pathData="M34,36 L42,36 L58,54 L42,72 L34,72 L50,54 Z" />
+
+    <!-- Cursor "_" -->
+    <path
+        android:fillColor="#FF34D399"
+        android:pathData="M58,64 L76,64 L76,72 L58,72 Z" />
+</vector>

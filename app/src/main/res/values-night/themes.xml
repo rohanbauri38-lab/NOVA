@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.TemporaryRoot" parent="Theme.Material3.Dark.NoActionBar">
+
+        <!-- Premium dark navy background -->
+        <item name="android:windowBackground">#080D18</item>
+        <item name="android:colorBackground">#080D18</item>
+        <item name="android:statusBarColor">#080D18</item>
+        <item name="android:navigationBarColor">#080D18</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+
+        <!-- Electric purple primary -->
+        <item name="colorPrimary">#8B5CF6</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">#2E1D5E</item>
+        <item name="colorOnPrimaryContainer">#DDD6FE</item>
+
+        <!-- Cyan secondary -->
+        <item name="colorSecondary">#22D3EE</item>
+        <item name="colorOnSecondary">#08222A</item>
+        <item name="colorControlActivated">#8B5CF6</item>
+
+        <!-- Dark glass surfaces -->
+        <item name="colorSurface">#0F1726</item>
+        <item name="colorOnSurface">#F8FAFC</item>
+        <item name="colorSurfaceContainer">#111A2E</item>
+        <item name="colorSurfaceContainerHigh">#161E33</item>
+        <item name="colorOutline">#334155</item>
+
+        <!-- Preference Styling -->
+        <item name="preferenceTheme">@style/PreferenceThemeOverlay</item>
+        <item name="switchPreferenceCompatStyle">@style/Widget.Material3.CompoundButton.Switch</item>
+    </style>
+</resources>
